@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerador de sensibilidade</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+  <div id="particles-js"></div>
+  <header class="cabeçalho">
+    <h1>Gerador de Sensibilidade</h1>
+    <h2>Encontre a melhor configuração para o seu aparelho</h2>
+  </header>
+  <main class="container">
+    <section>
+      <h1>Sensibilidade</h1>
+
+      <p>
+        Escolha a marca e modelo para gerar sua melhor sensibilidade.
+      </p>
+    </section>
+    <section>
+      <select name="" class="marca" id="marca" onchange="getModel()">
+        <option value="">Selecione a marca</option>
+        <option value="Apple">Apple</option>
+        <option value="Samsung">Samsung</option>
+        <option value="Xiaomi">Xiaomi</option>
+        <option value="Motorola">Motorola</option>
+        <option value="Asus">Asus</option>
+        <option value="Realme">Realme</option>
+        <option value="Huawei">Huawei</option>
+        <option value="LG">LG</option>
+        <option value="Sony">Sony</option>
+        <option value="Infinix">Infinix</option>
+        <option value=""></option>
+      </select>
+      <select id="modelo">
+        <option value="">Selecione o modelo</option>
+      </select>
+      <section class="sensi-mode">
+        <p>modo de sensibilidade</p>
+        <div class="sensi-mode-btns">
+          <button class="btn-alta">Alta</button>
+          <button class="btn-padrao">Padrão</button>
+        </div>
+      </section>
+      <section>
+        <button class="action">Gerar</button>
+      </section>
+    </section>
+  </main>
+  <footer class="rodape">
+    <p>Desenvolvido por: 
+      <a href="https://www.tiktok.com/@glvffx?_r=1&_t=ZS-94I7TkNSTno" target="_blank">
+         <i class="fa-brands fa-tiktok" style="color: rgb(255, 255, 255);"></i> 
+         <strong>glvffx</strong>
+      </a>
+    </p>
+  </footer>
+  <script src="/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script>
+    particlesJS('particles-js', {
+      particles: {
+        number: {
+          value: 80,
+          density: {
+            enable: true,
+            value_area: 800
+          }
+        },
+        color: {
+          value: "#ffffff"
+        },
+        shape: {
+          type: "circle",
+          stroke: {
+            width: 0,
+            color: "#000000"
+          },
+          polygon: {
+            nb_sides: 5
+          },
+          image: {
+            src: "img/github.svg",
+            width: 100,
+            height: 100
+          }
+        },
+        opacity: {
+          value: 0.5,
+          random: false,
+          anim: {
+            enable: false,
+            speed: 1,
+            opacity_min: 0.1,
+            sync: false
+          }
+        },
+        size: {
+          value: 3,
+          random: true,
+          anim: {
+            enable: false,
+            speed: 40,
+            size_min: 0.1,
+            sync: false
+          }
+        },
+        line_linked: {
+          enable: true,
+          distance: 150,
+          color: "#ffffff",
+          opacity: 0.4,
+          width: 1
+        },
+        move: {
+          enable: true,
+          speed: 1,
+          direction: "none",
+          random: false,
+          straight: false,
+          out_mode: "out",
+          bounce: false,
+          attract: {
+            enable: false,
+            rotateX: 600,
+            rotateY: 1200
+          }
+        }
+      },
+      interactivity: {
+        detect_on: "canvas",
+        events: {
+          onhover: {
+            enable: false,
+            mode: "repulse"
+          },
+          onclick: {
+            enable: true,
+            mode: "push"
+          },
+          resize: true
+        },
+        modes: {
+          grab: {
+            distance: 400,
+            line_linked: {
+              opacity: 1
+            }
+          },
+          bubble: {
+            distance: 400,
+            size: 40,
+            duration: 2,
+            opacity: 8,
+            speed: 3
+          },
+          repulse: {
+            distance: 200,
+            duration: 0.4
+          },
+          push: {
+            particles_nb: 4
+          },
+          remove: {
+            particles_nb: 2
+          }
+        }
+      },
+      retina_detect: true
+    });
+  </script>
+</body>
+
+</html>
